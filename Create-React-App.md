@@ -49,7 +49,15 @@ request: localhost
 proxy: destination.com
 
 ```
-> 如果你 production 遇到這種問題，需要請你的 backend 開 CORS header。
+> 如果你 production 遇到這種問題， 還是需要請你的 backend 開 CORS header。
+
 
 但最後再提醒一次，這些都只是在開發上有用而已，也就是 `npm run start`，production 的時候是沒用的。
+
+### 自訂 proxy
+總歸一句，這個 Proxy 只是 CRA 提供的方便東西，如果需要更複雜的設定：例如在 proxy 加上 header，改變 origin 之類的東西。可以看[這裡](
+https://create-react-app.dev/docs/proxying-api-requests-in-development/#configuring-the-proxy-manually)
+
+
+
 
