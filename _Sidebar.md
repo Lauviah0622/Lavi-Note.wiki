@@ -1,2 +1,3 @@
 - [React](https://github.com/Lauviah0622/Lavi-wiki/wiki/React)
   - [React Query](https://github.com/Lauviah0622/Lavi-wiki/wiki/React-Query)
+  - [React Query](https://github.com/Lauviah0622/Lavi-wiki/wiki/Create-React-App)
