@@ -58,8 +58,8 @@ proxy: destination.com
 總歸一句，這個 Proxy 只是 CRA 提供的方便東西，如果需要更複雜的設定：例如在 proxy 加上 header，改變 origin 之類的東西。可以看[這裡](
 https://create-react-app.dev/docs/proxying-api-requests-in-development/#configuring-the-proxy-manually)
 
-### 補充
-- axios 的 proxy
+### 參考連結
+- [axios 的 proxy](https://github.com/Lauviah0622/Lavi-wiki/wiki/Axios#proxy)
 
 
 
