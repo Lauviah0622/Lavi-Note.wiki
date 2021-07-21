@@ -1,5 +1,3 @@
-# React Hooks
-
 ## useState
 處理 Component 的狀態，在 MVC 模型裡面，state 決定 view
 
