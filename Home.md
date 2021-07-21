@@ -1,1 +1,1 @@
-Welcome to the Lavi-wiki wiki!
+Welcome to the Lavi-wiki no wiki!
