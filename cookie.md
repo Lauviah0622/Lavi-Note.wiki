@@ -251,20 +251,23 @@ ex
 第三方 cookie
 會用在？
 
-第三方 cookie 相關法律
+## 第三方 cookie 相關法律
 
 1.  The General Data Privacy Regulation (GDPR) in the European Union
 2.  The ePrivacy Directive in the EU
 3.  The California Consumer Privacy Act
 
 要做到以下行為
+
 - 提醒用戶網站有用 cookie
 - 允許用戶不接收全部 or 大部分 cookie
 - 允許用戶不接受 cookie 但還是可以用網站的大部分功能
 
+## 其他
+### Zombie Cookie
 
-Zombie Cookie
-
-1. server 不執行 set-cookie，但是把資料存在 cookie 以外的地方
-2. client 端的網站透過 JS 建立 cookie，
+1. server 不放 set-cookie 的 header，但是把資料存在 cookie 以外的地方
+2. client 端的網站透過 JS 建立 cookie ，
 3. 然後即使沒有 set-cookie 的 header，還是被建立 cookie了，而且你的資料也還是被送出去
+
+這種 cookie 很難完全刪除，每次建就要每次刪，而且也不符合 RFC 的規範
